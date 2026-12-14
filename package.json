@@ -9,7 +9,7 @@
     "underscore" : "latest",
     "bbcode" : "0.1.x",
     "grunt" : "0.4.x",
-    "moment" : "2.4.0",
+    "moment" : "2.31.0",
     "util" : "latest",
     "grunt-contrib-uglify" : "latest",
     "grunt-contrib-jshint" : "latest",
